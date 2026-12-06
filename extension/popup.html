@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Возврат фото 18+ WB</title>
+<style>
+  body { margin:0; width:300px; font:13px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; color:#1b1b1b; background:#fff; }
+  .hd { display:flex; align-items:center; gap:8px; padding:10px 12px; border-bottom:1px solid #eee; }
+  .hd b { font-size:14px; }
+  .hd .tag { margin-left:auto; font-size:11px; color:#777; }
+  .row { display:flex; align-items:center; gap:8px; padding:9px 12px; }
+  .row + .row { border-top:1px solid #f2f2f2; }
+  .row label { flex:1; }
+  .row .hint { display:block; font-size:11px; color:#777; }
+  .stat { font-variant-numeric:tabular-nums; font-weight:600; }
+  .small { color:#777; font-size:11px; }
+  .foot { padding:10px 12px; border-top:1px solid #eee; color:#666; font-size:11px; }
+  .warn { color:#a33; }
+  input[type=checkbox] { width:16px; height:16px; }
+</style>
+</head>
+<body>
+  <div class="hd">
+    <b>🔞 Возврат фото для товаров 18+</b>
+    <span class="tag" id="brand">wildberries.by</span>
+  </div>
+
+  <div class="row">
+    <label for="enabled">Возвращать фото и описание
+      <span class="hint">С лета 2026 у товаров 18+ на wildberries.by вместо фото заглушка, а блок «О товаре» урезан</span>
+    </label>
+    <input type="checkbox" id="enabled">
+  </div>
+
+  <div class="row">
+    <label>Фото на этой странице</label>
+    <span class="stat" id="count">—</span>
+  </div>
+
+  <div class="foot">
+    <div id="note">Если фото не появились: обновите вкладку. Агрессивная защита браузера от сторонних доменов может блокировать загрузку фото с CDN Wildberries — для wildberries.by держите базовый уровень защиты.</div>
+    <div class="warn" style="margin-top:6px">Только для совершеннолетних. Кнопка «скрыть» внизу слева на странице выключает всё одним кликом.</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

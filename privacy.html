@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — Возврат фото для товаров 18+ WB (unofficial)</title>
+  <meta name="description" content="Политика конфиденциальности неофициального расширения для wildberries.by: нет сервера разработчика, нет аналитики и трекеров, только локальные настройки.">
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1b1b1b; background: #fafafa; }
+    main { max-width: 860px; margin: 0 auto; padding: 32px 20px; }
+    h1 { font-size: 30px; margin: 0 0 8px; }
+    h2 { font-size: 21px; margin-top: 28px; }
+    h3 { font-size: 17px; margin-top: 20px; }
+    .card { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 20px; margin: 18px 0; }
+    code { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    a { color: #0757ba; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Политика конфиденциальности</h1>
+  <p>Обновлено: 2026-12-04</p>
+
+  <div class="card">
+    <p>Это неофициальное расширение для <code>wildberries.by</code> не имеет собственного сервера, не использует аналитику и не отправляет данные расширения разработчику или сторонним сервисам.</p>
+
+    <h3>Локальные данные</h3>
+    <p>Расширение хранит только свои настройки и технический кэш CDN-зеркал в локальном хранилище браузера:</p>
+    <ul>
+      <li>включено или выключено расширение;</li>
+      <li>кэш списка CDN-зеркал Wildberries на срок до 6 часов.</li>
+    </ul>
+    <p>Эти данные остаются на устройстве пользователя.</p>
+
+    <h3>Что расширение читает на сайте</h3>
+    <p>Расширение читает одно значение, которое пишет сам Wildberries: отметку о подтверждении возраста, которую площадка хранит в локальном хранилище сайта в ключе <code>__ac</code> на устройстве пользователя. Расширение только проверяет, ответил ли посетитель на вопрос сайта &laquo;Подтвердите свой возраст&raquo;. Это значение не изменяется, не копируется, не сохраняется и никуда не передаётся. Пока подтверждение не дано или срок его действия истёк, расширение вообще не меняет страницу: фото остаются ровно такими, их показывает Wildberries.</p>
+    <p>На странице товара расширение также записывает один короткий диагностический атрибут (<code>data-wb18-dbg</code> у элемента <code>&lt;html&gt;</code>): номер артикула, сколько фото отдало зеркало CDN и собраны ли два блока. Персональных данных в нём нет, никуда он не передаётся и исчезает вместе со страницей.</p>
+
+    <h3>Запросы к CDN Wildberries</h3>
+    <p>Для восстановления фото и полного описания товара расширение обращается напрямую к медиа/CDN-доменам Wildberries, в основном к поддоменам:</p>
+    <ul>
+      <li><code>wbbasket.ru</code>;</li>
+      <li><code>geobasket.net</code>.</li>
+    </ul>
+    <p>В запросах могут присутствовать только технические данные товара, необходимые для работы функции:</p>
+    <ul>
+      <li>артикул / идентификатор <code>nm</code>;</li>
+      <li>токен размера изображения;</li>
+      <li>индекс фотографии;</li>
+      <li>имя JSON-файла, например <code>card.json</code> или <code>rich_v1.json</code>.</li>
+    </ul>
+    <p>Расширение не отправляет разработчику данные аккаунта пользователя, cookies, имя, e-mail, пароли, историю покупок, платёжные данные или аналитические идентификаторы. Данные пользователей не продаются и не передаются третьим лицам.</p>
+
+    <h3>Раскрытие данных для Firefox</h3>
+    <p>Для встроенного согласия Firefox расширение объявляет <code>websiteActivity</code> как необходимые данные, потому что запрашивает URL CDN Wildberries, построенные из страниц и идентификаторов товаров, которые пользователь сейчас просматривает.</p>
+
+    <h3>Оговорка про браузер</h3>
+    <p>Браузер может передавать на целевой хост обычные HTTP-метаданные, например IP-адрес. Расширение старается не передавать <code>Referer</code> через <code>no-referrer</code> и использует <code>credentials: omit</code> для JSON-запросов со стороны расширения.</p>
+
+    <h3>Возрастное ограничение</h3>
+    <p>Расширение предназначено только для совершеннолетних. Оно работает со страницами и медиа <code>wildberries.by</code>. Пользователь отвечает за соблюдение местного законодательства и правил торговой площадки.</p>
+  </div>
+
+  <div class="card">
+    <h2>English (short version)</h2>
+    <p>This unofficial extension for <code>wildberries.by</code> has no backend, no analytics and no trackers, and sends no extension data to the developer or to third parties.</p>
+    <ul>
+      <li><strong>Stored locally:</strong> one on/off setting and a technical Wildberries CDN mirror cache (max 6 hours); it stays on the device.</li>
+      <li><strong>Read from the site:</strong> the site's own age-confirmation flag in the <code>__ac</code> key of <code>localStorage</code>, written by Wildberries. It is only checked, never written, copied or transmitted. Without that confirmation the page is not changed at all.</li>
+      <li><strong>Written to the page:</strong> one diagnostic attribute <code>data-wb18-dbg</code> on <code>&lt;html&gt;</code>: article number, photo count, block status. No personal data, never transmitted, removed with the page.</li>
+      <li><strong>Network:</strong> only Wildberries media/CDN hosts (<code>*.wbbasket.ru</code>, <code>*.geobasket.net</code>) with technical product data only: article (<code>nm</code>), image size token, photo index, JSON file name. No account data, cookies, names, e-mails, passwords, purchase history, payment data or analytics identifiers.</li>
+      <li><strong>Firefox consent:</strong> <code>websiteActivity</code> is declared as required data because CDN URLs are derived from the product page being viewed.</li>
+      <li><strong>Caveat:</strong> the browser still sends normal HTTP metadata (e.g. IP address) to the destination host; the extension uses <code>no-referrer</code> and <code>credentials: omit</code> for its own requests.</li>
+    </ul>
+    <p>Adults only. The user is responsible for complying with local law and marketplace terms.</p>
+  </div>
+
+  <p><a href="support.html">Поддержка / Support</a> · <a href="index.html">О расширении</a></p>
+</main>
+</body>
+</html>

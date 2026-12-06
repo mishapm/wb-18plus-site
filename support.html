@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- Имя архива, версия и ссылки на вложения Releases подставляет
+     scripts/publish-site.js при публикации. -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поддержка — Возврат фото для товаров 18+ WB (unofficial)</title>
+  <meta name="description" content="Поддержка неофициального расширения «Возврат фото для товаров 18+ WB» для wildberries.by: установка, частые вопросы, контакты.">
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1b1b1b; background: #fafafa; }
+    main { max-width: 860px; margin: 0 auto; padding: 32px 20px; }
+    h1 { font-size: 30px; margin: 0 0 8px; }
+    h2 { font-size: 21px; margin-top: 28px; }
+    h3 { font-size: 17px; margin-top: 18px; }
+    .card { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 20px; margin: 18px 0; }
+    code { font-family: ui-monospace, Menlo, Consolas, monospace; }
+    a { color: #0757ba; }
+    .warning { border-left: 5px solid #b54708; background: #fff7ed; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Поддержка / Support</h1>
+  <p>Неофициальное расширение <code>Возврат фото для товаров 18+ WB (unofficial)</code> для <code>wildberries.by</code>. Страница должна содержать реальный канал поддержки до подачи в Firefox Add-ons.</p>
+
+  <div class="card warning">
+    <strong>18+</strong>
+    <p>Расширение предназначено только для совершеннолетних. Оно не связано с Wildberries, не подтверждает возраст за пользователя и не обходит фильтры выдачи.</p>
+  </div>
+
+  <h2>Какую проблему решает</h2>
+  <p>С лета 2026 года на <code>wildberries.by</code> у товаров 18+ вместо фото белая заглушка, а блок «О товаре» урезан: товар приходится покупать, не видя ни изображения, ни описания, ни комплектации. Причина — постановление Совета Министров Республики Беларусь от 16.05.2025 № 268, которым изменены правила продажи товаров при дистанционной торговле: сведения о продукции сексуального назначения теперь предоставляются только текстом, без изображений (п. 10 Правил, действует с 22.08.2025).</p>
+  <p>Расширение возвращает фото и полное описание в браузере того пользователя, который сам подтвердил возраст на сайте Wildberries.</p>
+
+  <h2>Установка</h2>
+  <div class="card">
+    <h3>Firefox</h3>
+    <p>Для обычной установки используйте подписанный <code>.xpi</code>, который выдаёт Firefox Add-ons: подпись Mozilla появляется после публикации расширения (публичный листинг или unlisted-подпись). До этого момента архив с этой страницы в Firefox устанавливается только как временное дополнение.</p>
+    <p>Для локальной проверки откройте <code>about:debugging#/runtime/this-firefox</code>, выберите «Загрузить временное дополнение…» и укажите <code>manifest.json</code> из папки <code>extension</code> в архиве или в репозитории.</p>
+
+    <h3>Chrome, Edge, Vivaldi, Яндекс.Браузер</h3>
+    <p>Скачайте архив <a href="https://github.com/mishapm/wb-18plus-site/releases/download/v1.0.4/photos-for-wildberries-by-unofficial-1.0.4.zip">photos-for-wildberries-by-unofficial-1.0.4.zip</a> из <a href="https://github.com/mishapm/wb-18plus-site/releases">Releases</a>, распакуйте его, откройте <code>chrome://extensions</code>, включите «Режим разработчика», нажмите «Загрузить распакованное расширение» и укажите папку <code>extension</code> из распакованного архива.</p>
+  </div>
+
+  <h2>Контакты</h2>
+  <div class="card">
+    <ul>
+      <li>Вопросы и ошибки: <a href="https://github.com/mishapm/wb-18plus-site/issues">Issues публичного репозитория</a> (русский или английский);</li>
+      <li>Сборки и архивы: <a href="https://github.com/mishapm/wb-18plus-site/releases">страница релизов</a>;</li>
+      <li>Исходный код расширения: <a href="https://github.com/mishapm/wb-18plus-site">github.com/mishapm/wb-18plus-site</a>.</li>
+    </ul>
+  </div>
+
+  <h2>Частые вопросы</h2>
+  <div class="card">
+    <ul>
+      <li>Фото не появились — перезагрузите вкладку <code>wildberries.by</code>.</li>
+      <li>Страница вообще не изменилась — значит на ней ещё не отвечен вопрос Wildberries «Подтвердите свой возраст». Без этого расширения ничего не делает.</li>
+      <li>Фото грузятся, но не показываются на странице — агрессивный уровень защиты браузера от сторонних доменов может блокировать загрузку с CDN-доменов Wildberries. Для <code>wildberries.by</code> держите базовый (стандартный) уровень защиты.</li>
+      <li>Счётчик показывает «—» — content script не загрузился во вкладку, перезагрузите страницу.</li>
+      <li>Страница товара не открывается — площадка могла скрыть товар из поиска, откройте артикул напрямую.</li>
+      <li>Расширение работает только на <code>wildberries.by</code>; в приложениях Wildberries и на других доменах WB оно не работает.</li>
+      <li>Фото покупателей в отзывах вернуть нельзя: для товаров 18+ Wildberries их не отдаёт.</li>
+    </ul>
+  </div>
+
+  <div class="card" lang="en">
+    <h2>English (short)</h2>
+    <p>This is an unofficial browser extension for <code>wildberries.by</code> (Belarusian storefront), not affiliated with Wildberries. Since the summer of 2026 that storefront shows a blank placeholder instead of photos of 18+ products and trims the &laquo;About product&raquo; block: Belarusian rules on distance trade (Council of Ministers Resolution No.&nbsp;268 of 16.05.2025, amending the distance-trade selling rules, clause 10, in force since 22.08.2025) allow only text information for this product category, without any images. Buyers end up purchasing without seeing the product.</p>
+    <p>The extension restores the real photos and the full &laquo;About product&raquo; block in the browser of the user who has already answered the marketplace&rsquo;s own question &laquo;Подтвердите свой возраст&raquo; (Confirm your age). Until that confirmation is given, the extension does not change the page at all. It has no backend, no analytics and no trackers, and only reads public product files from the Wildberries CDN allowlist &mdash; see <a href="privacy.html">the privacy policy</a>. Adults only.</p>
+    <p>Installation: Firefox &mdash; a signed <code>.xpi</code> from Firefox Add-ons or from the author; Chromium browsers &mdash; <code>chrome://extensions</code> &rarr; Developer mode &rarr; &laquo;Load unpacked extension&raquo; &rarr; the <code>extension</code> folder. Questions: the contacts above (Russian or English).</p>
+  </div>
+
+  <p><a href="privacy.html">Политика конфиденциальности</a> · <a href="index.html">О расширении</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Возврат фото для товаров 18+ WB (unofficial)",
+  "version": "1.0.4",
+  "description": "Возвращает фото и блок «О товаре» у товаров 18+ на wildberries.by. 18+. Не связано с Wildberries.",
+  "homepage_url": "https://mishapm.github.io/wb-18plus-site/",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://*.wbbasket.ru/*",
+    "https://*.geobasket.net/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "photos-for-wildberries-by-unofficial@github.io",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["websiteActivity"]
+      }
+    }
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Возврат фото 18+ для wildberries.by (unofficial)",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://wildberries.by/*",
+        "https://www.wildberries.by/*",
+        "https://m.wildberries.by/*"
+      ],
+      "js": ["engine.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
