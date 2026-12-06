@@ -47,26 +47,32 @@
 
 ## Установка
 
-**Firefox.** Расширение готовится к публикации в Firefox Add-ons; после появления
-листинга установка будет в один клик. До этого в Firefox его можно загрузить только
-как временное дополнение для проверки:
-`about:debugging#/runtime/this-firefox` → «Загрузить временное дополнение…» →
-файл `extension/manifest.json`. Подписанный Mozilla `.xpi` появится вместе с
-публикацией в магазине.
+**Firefox.** Обычный Firefox и Beta устанавливают только дополнения, подписанные
+Mozilla. Подписанный `.xpi` появится после подписи в Firefox Add-ons; ставится он
+из файла: скачать `.xpi`, затем `about:addons` → шестерёнка → «Установить дополнение
+из файла» (*Install Add-on From File*) → выбрать файл → «Добавить». Пока подписи нет,
+для Firefox два способа: временная загрузка
+(`about:debugging#/runtime/this-firefox` → «Загрузить временное дополнение…» →
+файл `extension/manifest.json`, работает до перезапуска браузера) и постоянная
+установка без подписи в Firefox ESR, Developer Edition или Nightly — там в
+`about:config` переключается `xpinstall.signatures.required` в `false` (в обычном
+Firefox этот переключатель недоступен).
 
-**Chrome, Edge, Vivaldi, Яндекс.Браузер, Brave.** Скачайте архив ниже,
-распакуйте, откройте `chrome://extensions`, включите «Режим разработчика»,
-нажмите «Загрузить распакованное расширение» и укажите папку `extension`.
+**Chrome, Edge, Vivaldi, Яндекс.Браузер, Brave.** Работает уже сейчас: возьмите
+папку [`extension`](https://github.com/mishapm/wb-18plus-site/tree/main/extension) из этого репозитория (или скачайте репозиторий
+архивом), откройте `chrome://extensions`, включите «Режим разработчика», нажмите
+«Загрузить распакованное расширение» и укажите эту папку.
 
-Сборка публикуется в Releases этого репозитория — там же лежат архив и хеши:
+Собранный пакет и контрольные суммы публикуются в [релизах](https://github.com/mishapm/wb-18plus-site/releases).
+Статус: архив отправлен в Mozilla на подпись, подпись ещё не готова — подписанный
+Firefox `.xpi` появится там же, как только Mozilla её выдаст.
+GitHub отдаёт `.xpi` с типом `application/x-xpinstall`, поэтому в Firefox установка
+начинается по клику на файл; если этого не произошло — `about:addons` → шестерёнка →
+«Установить дополнение из файла».
+Хеши публикуются рядом с файлами, в тексте релиза: каждая пересборка даёт новый
+архив, поэтому отдельный «вечный» хеш в README был бы неправдой.
 
-| Файл | SHA-256 |
-| --- | --- |
-| [`photos-for-wildberries-by-unofficial-1.0.4.zip`](https://github.com/mishapm/wb-18plus-site/releases/download/v1.0.4/photos-for-wildberries-by-unofficial-1.0.4.zip) | `d7d86f64adda65a25ddf96d9aa59577f9ebdf3f6201d8dbd3046066c8a12fa41` |
-
-Список хешей отдельным файлом: [SHA256SUMS.txt](https://github.com/mishapm/wb-18plus-site/releases/download/v1.0.4/SHA256SUMS.txt).
-Все сборки: [страница релизов](https://github.com/mishapm/wb-18plus-site/releases).
-Проверить локально: `shasum -a 256 photos-for-wildberries-by-unofficial-1.0.4.zip`.
+Версия: 1.0.4 (2026-12-06).
 
 ## Приватность
 

@@ -82,11 +82,25 @@
   </ul>
 
   <h2>Установка</h2>
-  <p>Текущая сборка в Releases: <a href="https://github.com/mishapm/wb-18plus-site/releases/download/v1.0.4/photos-for-wildberries-by-unofficial-1.0.4.zip">photos-for-wildberries-by-unofficial-1.0.4.zip</a>,
-     SHA-256 <code>d7d86f64adda65a25ddf96d9aa59577f9ebdf3f6201d8dbd3046066c8a12fa41</code>
-     (<a href="https://github.com/mishapm/wb-18plus-site/releases/download/v1.0.4/SHA256SUMS.txt">SHA256SUMS.txt</a>, <a href="https://github.com/mishapm/wb-18plus-site/releases">все релизы</a>).</p>
-  <p><strong>Firefox.</strong> Расширение готовится к публикации в Firefox Add-ons — после публикации установка будет в один клик. До этого в Firefox его можно загрузить только как временное дополнение: <code>about:debugging#/runtime/this-firefox</code> → «Загрузить временное дополнение…» → <code>manifest.json</code> из папки <code>extension</code>. Для постоянной установки Firefox нужен подписанный Mozilla <code>.xpi</code>.</p>
-  <p><strong>Браузеры на Chromium</strong> (Chrome, Edge, Vivaldi, Яндекс.Браузер, Brave): распакуйте архив, откройте <code>chrome://extensions</code>, включите «Режим разработчика», нажмите «Загрузить распакованное расширение» и укажите папку <code>extension</code>.</p>
+  <p><strong>Браузеры на Chromium</strong> (Chrome, Edge, Vivaldi, Яндекс.Браузер, Brave) — работает уже сейчас: возьмите папку
+    <a href="https://github.com/mishapm/wb-18plus-site/tree/main/extension"><code>extension</code> из репозитория</a> (или скачайте репозиторий архивом и распакуйте),
+    откройте <code>chrome://extensions</code>, включите «Режим разработчика», нажмите «Загрузить распакованное расширение»
+    и укажите эту папку.</p>
+  <p><strong>Firefox.</strong> Обычный Firefox ставит только дополнения, подписанные Mozilla. Подписанный <code>.xpi</code>
+    появится на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a> после подписи в Firefox Add-ons: по ссылке на такой файл
+    Firefox предлагает установить дополнение сразу. Если он вместо этого просто скачал файл — открыть
+    <code>about:addons</code> → шестерёнка → «Установить дополнение из файла»
+    (<em>Install Add-on From File</em>) → выбрать <code>.xpi</code> → «Добавить». До подписи для Firefox два способа:
+    временная загрузка
+    в любом Firefox (<code>about:debugging#/runtime/this-firefox</code> → «Загрузить временное дополнение…» →
+    <code>manifest.json</code> из папки <code>extension</code>, работает до перезапуска) или постоянная установка
+    в Firefox ESR / Developer Edition / Nightly с переключателем
+  <code>xpinstall.signatures.required = false</code> в <code>about:config</code>.</p>
+  <p>Текущая версия: 1.0.4 (2026-12-06). Контрольные суммы собранных файлов публикуются
+    рядом с ними же, на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a>.</p>
+  <p><strong>Статус сборки для Firefox.</strong> Архив отправлен в Mozilla на подпись, подпись ещё не готова.
+    Как только её выдадут, подписанный <code>.xpi</code> появится в <a href="https://github.com/mishapm/wb-18plus-site/releases">релизах</a> вместе
+    с архивом и контрольными суммами.</p>
 
   <footer>
     <p>Неофициальный проект. Wildberries — товарный знак соответствующего правообладателя.</p>
