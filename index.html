@@ -86,21 +86,18 @@
     <a href="https://github.com/mishapm/wb-18plus-site/tree/main/extension"><code>extension</code> из репозитория</a> (или скачайте репозиторий архивом и распакуйте),
     откройте <code>chrome://extensions</code>, включите «Режим разработчика», нажмите «Загрузить распакованное расширение»
     и укажите эту папку.</p>
-  <p><strong>Firefox.</strong> Обычный Firefox ставит только дополнения, подписанные Mozilla. Подписанный <code>.xpi</code>
-    появится на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a> после подписи в Firefox Add-ons: по ссылке на такой файл
-    Firefox предлагает установить дополнение сразу. Если он вместо этого просто скачал файл — открыть
-    <code>about:addons</code> → шестерёнка → «Установить дополнение из файла»
-    (<em>Install Add-on From File</em>) → выбрать <code>.xpi</code> → «Добавить». До подписи для Firefox два способа:
-    временная загрузка
+  <p><strong>Firefox.</strong> Сборка подписана Mozilla, поэтому обычный Firefox (и Beta) устанавливает её без
+    каких-либо настроек. Скачайте подписанный <code>.xpi</code> с <a href="https://github.com/mishapm/wb-18plus-site/releases">страницы релизов</a>
+    и нажмите на него: GitHub отдаёт такой файл с типом дополнения, и Firefox сам предлагает установку. Если он
+    вместо этого просто сохранил файл — открыть <code>about:addons</code> → шестерёнка → «Установить дополнение из файла»
+    (<em>Install Add-on From File</em>) → выбрать <code>.xpi</code> → «Добавить».</p>
+  <p>Для разработки подходит и неподписанный пакет: временная загрузка
     в любом Firefox (<code>about:debugging#/runtime/this-firefox</code> → «Загрузить временное дополнение…» →
     <code>manifest.json</code> из папки <code>extension</code>, работает до перезапуска) или постоянная установка
     в Firefox ESR / Developer Edition / Nightly с переключателем
   <code>xpinstall.signatures.required = false</code> в <code>about:config</code>.</p>
-  <p>Текущая версия: 1.0.4 (2026-12-06). Контрольные суммы собранных файлов публикуются
+  <p>Текущая версия: 1.0.4 (2026-12-10). Контрольные суммы выложенных файлов публикуются
     рядом с ними же, на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a>.</p>
-  <p><strong>Статус сборки для Firefox.</strong> Архив отправлен в Mozilla на подпись, подпись ещё не готова.
-    Как только её выдадут, подписанный <code>.xpi</code> появится в <a href="https://github.com/mishapm/wb-18plus-site/releases">релизах</a> вместе
-    с архивом и контрольными суммами.</p>
 
   <footer>
     <p>Неофициальный проект. Wildberries — товарный знак соответствующего правообладателя.</p>

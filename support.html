@@ -37,23 +37,23 @@
   <h2>Установка</h2>
   <div class="card">
     <h3>Firefox</h3>
-    <p>Обычный Firefox (и Beta) ставит только дополнения, подписанные Mozilla. Подписанный <code>.xpi</code> появится на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a> после того, как расширение пройдёт подпись в Firefox Add-ons. Установка:</p>
+    <p>Обычный Firefox (и Beta) устанавливает это дополнение без каких-либо настроек: сборка подписана Mozilla. Подписанный <code>.xpi</code> лежит на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a>. Установка:</p>
     <ol>
       <li>нажмите на файл <code>.xpi</code> на странице релизов — Firefox скачивает его с типом дополнения и сам предлагает установить;</li>
       <li>если вместо предложения установки файл просто скачался: откройте <code>about:addons</code>, нажмите значок шестерёнки и выберите «Установить дополнение из файла» (<em>Install Add-on From File</em>);</li>
       <li>укажите скачанный <code>.xpi</code> и подтвердите кнопку «Добавить» — дополнение появится в списке установленных.</li>
     </ol>
-    <p>Пока подпись не готова, для Firefox доступны два способа:</p>
+    <p>Ещё два способа — для разработки и проверки неподписанной сборки:</p>
     <ul>
       <li><strong>временная загрузка</strong> в любом Firefox: <code>about:debugging#/runtime/this-firefox</code> → «Загрузить временное дополнение…» → <code>manifest.json</code> из папки <code>extension</code> в архиве или в репозитории; такое дополнение работает до перезапуска браузера;</li>
-      <li><strong>Firefox ESR, Developer Edition или Nightly</strong> — постоянная установка без подписи: в <code>about:config</code> переключить <code>xpinstall.signatures.required</code> в <code>false</code>, затем открыть zip-архив с файлами расширения (собранный пакет появится на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a>; его также можно собрать самому, заархивировав содержимое папки <code>extension</code>). В обычном Firefox и Beta этот переключатель недоступен.</li>
+      <li><strong>Firefox ESR, Developer Edition или Nightly</strong> — постоянная установка без подписи: в <code>about:config</code> переключить <code>xpinstall.signatures.required</code> в <code>false</code>, затем открыть zip-архив с файлами расширения (собранный пакет этой же версии лежит на <a href="https://github.com/mishapm/wb-18plus-site/releases">странице релизов</a>; его также можно собрать самому, заархивировав содержимое папки <code>extension</code>). В обычном Firefox и Beta этот переключатель недоступен.</li>
     </ul>
 
     <h3>Chrome, Edge, Vivaldi, Яндекс.Браузер, Brave</h3>
     <p>Работает уже сейчас: возьмите папку <a href="https://github.com/mishapm/wb-18plus-site/tree/main/extension"><code>extension</code> из репозитория</a>
     (или скачайте репозиторий архивом и распакуйте), откройте <code>chrome://extensions</code>, включите «Режим разработчика»,
     нажмите «Загрузить распакованное расширение» и укажите эту папку. Собранный пакет этой же версии
-    будет лежать в <a href="https://github.com/mishapm/wb-18plus-site/releases">релизах</a> вместе с контрольными суммами.</p>
+    лежит в <a href="https://github.com/mishapm/wb-18plus-site/releases">релизах</a> вместе с подписанным для Firefox <code>.xpi</code> и контрольными суммами.</p>
   </div>
 
   <h2>Контакты</h2>
@@ -82,7 +82,7 @@
     <h2>English (short)</h2>
     <p>This is an unofficial browser extension for <code>wildberries.by</code> (Belarusian storefront), not affiliated with Wildberries. Since the summer of 2026 that storefront shows a blank placeholder instead of photos of 18+ products and trims the &laquo;About product&raquo; block: Belarusian rules on distance trade (Council of Ministers Resolution No.&nbsp;268 of 16.05.2025, amending the distance-trade selling rules, clause 10, in force since 22.08.2025) allow only text information for this product category, without any images. Buyers end up purchasing without seeing the product.</p>
     <p>The extension restores the real photos and the full &laquo;About product&raquo; block in the browser of the user who has already answered the marketplace&rsquo;s own question &laquo;Подтвердите свой возраст&raquo; (Confirm your age). Until that confirmation is given, the extension does not change the page at all. It has no backend, no analytics and no trackers, and only reads public product files from the Wildberries CDN allowlist &mdash; see <a href="privacy.html">the privacy policy</a>. Adults only.</p>
-    <p>Installation: Firefox &mdash; a signed <code>.xpi</code> (from Firefox Add-ons once it is listed, or from our Releases page); if Firefox only downloads the file, use <code>about:addons</code> &rarr; gear icon &rarr; &laquo;Install Add-on From File&raquo;. Chromium browsers &mdash; <code>chrome://extensions</code> &rarr; Developer mode &rarr; &laquo;Load unpacked extension&raquo; &rarr; the <code>extension</code> folder. Questions: the contacts above (Russian or English).</p>
+    <p>Installation: Firefox &mdash; a signed <code>.xpi</code> (the same build, signed by Mozilla) from our Releases page; if Firefox only downloads the file, use <code>about:addons</code> &rarr; gear icon &rarr; &laquo;Install Add-on From File&raquo;. Chromium browsers &mdash; <code>chrome://extensions</code> &rarr; Developer mode &rarr; &laquo;Load unpacked extension&raquo; &rarr; the <code>extension</code> folder. Questions: the contacts above (Russian or English).</p>
   </div>
 
   <p><a href="privacy.html">Политика конфиденциальности</a> · <a href="index.html">О расширении</a></p>
